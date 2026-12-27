@@ -1,0 +1,1 @@
+{"name":"virtual-life-habana-online-server","version":"0.1.0","private":true,"description":"Servidor WebSocket inicial para Virtual Life Habana","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0"}}
